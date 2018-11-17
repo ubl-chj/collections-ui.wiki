@@ -12,7 +12,7 @@ An image can be built from the master branch root with this command:
 ```$ docker build --no-cache -t {your-org/your-image-name} .``` 
 
 ## Dependencies
-The search interface requires [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html).  A turn-key Elasticsearch deployment is provided using this [docker composition](https://github.com/ubl-chj/elastic-manifests/blob/master/src/main/resources/docker-compose.yml).  A Redis instance is also provided.  Redis will be used to store user-generated annotations.
+The search interface requires [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html).  A turn-key Elasticsearch deployment is provided using this [docker composition](https://github.com/ubl-chj/elastic-manifests/blob/master/src/main/resources/docker-compose.yml).  A [Redis](https://redis.io/) instance is also provided.  Redis will be used to store user-generated annotations.
 
 The viewer interface resolves UUIDs to manifest URIs using a [Firebase realtime database](https://firebase.google.com/docs/web/setup).  A manifest identifier is a version 5 UUID in the `url` namespace that is generated from the URI.  
 
