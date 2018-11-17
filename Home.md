@@ -16,4 +16,15 @@ The search interface requires [Elasticsearch](https://www.elastic.co/guide/en/el
 
 The viewer interface resolves UUIDs to manifest URIs using a [Firebase realtime database](https://firebase.google.com/docs/web/setup).  A manifest identifier is a version 5 UUID in the `url` namespace that is generated from the URI.  
 
-Authentication is provided using [Firebase Authentication](https://firebase.google.com/products/auth/)  
+Authentication is provided using [Firebase Authentication](https://firebase.google.com/products/auth/) 
+
+## Environment
+The build requires a `.env` file with the following key to exist in the `packages/collections-ui-app` directory:
+
+
+    REACT_APP_ELASTICSEARCH_HOST=
+    REACT_APP_OSD_COMPONENT_BASE=/view
+    REACT_APP_FIREBASE_KEY=
+    REACT_APP_VISION_API_KEY=
+
+https://es.iiif.cloud/ is the reference REACT_APP_ELASTICSEARCH_HOST implementation
